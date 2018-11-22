@@ -1,5 +1,3 @@
-# Tutorial Spark Importer
-
 The following section of this tutorial explains how data from the Camunda process engine can be preprocessed as a csv file using the Spark-Importer pipeline.
 
 ## 1. Export Camunda data
