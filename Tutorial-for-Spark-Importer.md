@@ -1,7 +1,7 @@
 The following section of this tutorial explains how data from the Camunda process engine can be preprocessed as a csv file using the Spark-Importer pipeline.
 
 ## 1. Export Camunda data
-If you do not have a Camunda database available yet, you can skip this step and use the example file [camundaExport](camundaExport.csv) as a data basis.
+If you do not have a Camunda database available yet, you can skip this step and use the example file [camundaExport](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/camundaExport.csv) as a data basis.
 
 To export the data from Camunda the tables *ACT_HI_PROCINST* and *ACT_HI_WARINST* have to be selected from the Camunda h2 database. For example the tool [razorsql](https://razorsql.com/) can be used for this.
 
