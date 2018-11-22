@@ -37,7 +37,7 @@ Now the application can be executed via the Run Configuration in the development
 -Dspark.master=local[*]
 ```
 
-Your working directory should now contain a result folder containing the preprocessed data in csv and parquet format. To compare your results, the [result](result.csv) file can also be found in the tutorial folder. Beside this file a default configuration file is generated listing all steps that have been performed during the last run. If you want to modify certain steps or add new steps, you have to adjust this file accordingly and run the application again.
+Your working directory should now contain a result folder containing the preprocessed data in csv and parquet format. To compare your results, the [result](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/camundaExport.csv) file can also be found in the tutorial folder. Beside this file a default configuration file is generated listing all steps that have been performed during the last run. If you want to modify certain steps or add new steps, you have to adjust this file accordingly and run the application again.
 
 
 ## 3. Create new step
@@ -79,4 +79,4 @@ To integrate the step into the pipeline, it has to be added to the pipeline conf
 	}
 },
 ```
-The result can also be found in the [result2.csv](result2.csv).
+The result can also be found in the [result2.csv](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result2.csv).
