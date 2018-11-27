@@ -78,7 +78,7 @@ public Dataset<Row> runPreprocessingStep(Dataset<Row> dataset, boolean writeStep
 
 
 
-## 3. Run Application
+## 3. Run application
 
 In order to add a new step to the pipeline, the default configuration has to be used. For this reason, the default pipeline must be executed once to create this configuration. Then the new step can be integrated.
 
