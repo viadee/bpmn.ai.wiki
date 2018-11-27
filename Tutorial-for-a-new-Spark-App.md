@@ -127,4 +127,4 @@ The configuration file is now in the folder of your project. The new step can no
 },
 ```
 
- When executing the pipeline again, this step is applied to the dataset as well. To compare your output, the result can be found [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result2.csv).
+When executing the pipeline again, this step is applied to the dataset as well. To compare your output, the result can be found [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result2.csv) and the complete Application [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/TestApp).
