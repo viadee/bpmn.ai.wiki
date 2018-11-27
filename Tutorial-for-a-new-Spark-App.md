@@ -4,9 +4,9 @@ The following section of this tutorial explains how a new Spark application can 
 
 
 
-## 1. Create a new java project and integrate spark-importer
+## 1. Create a new java project and integrate the Spark Importer
 
-First, a new Maven project must be created in the provided workspace. The Group Id and Version has to be set as follows:
+First, a new Maven project has to be created in the provided workspace. The Group Id and Version has to be set as follows:
 
 `Group Id: de.viadee.ki`
 `Version: 1.0.0-SNAPSHOT`
@@ -80,9 +80,9 @@ public Dataset<Row> runPreprocessingStep(Dataset<Row> dataset, boolean writeStep
 
 ## 3. Run Application
 
-In order to insert the new step into the pipeline, the default configuration must  be generated first. For this reason, the default pipeline must be executed once to create this configuration. Then the new step can be integrated.
+In order to add a new step to the pipeline, the default configuration has to be used. For this reason, the default pipeline must be executed once to create this configuration. Then the new step can be integrated.
 
-In the main method of the application, a CSVImportAndProcessingRunner is created.
+To execute the application a CSVImportAndProcessingRunner is created in the main method:
 
 ```java
 public class Application {
@@ -100,7 +100,7 @@ public class Application {
 }
 ```
 
-After setting the program arguments and VM arguments in the run configuration the application can be run.
+After setting the program arguments and VM arguments in the run configuration the application can be run. (Make sure to pass the correct paths.)
 
 **Program Arguments:**
 
@@ -127,4 +127,4 @@ The configuration file is now in the folder of your project. The new step can no
 },
 ```
 
- When executing the pipeline again, this step is applied to the dataset as well. The result can be found [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result2.csv).
+ When executing the pipeline again, this step is applied to the dataset as well. To compare your output, the result can be found [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result2.csv).
