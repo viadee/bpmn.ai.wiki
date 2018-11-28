@@ -109,7 +109,6 @@ First we create a data and a result folder
 
 	hadoop/bin/hadoop fs -mkdir /data /result
 	
-???CHMOD REQUIRED????
 	hadoop/bin/hadoop fs -chmod 777 /result
 	
 We can confirm that they have been created by running
