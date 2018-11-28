@@ -6,7 +6,7 @@ This document describes the steps that are implemented in the Spark Importer app
 When data runs through the processing, there are multiple steps involved. They differ in user configuration and generic processing steps and if the process or activity level is targeted for the processing. 
 
 The graph shows the overall processing pipieline:
-![alt text](./doc/pipeline-process.png "Spark processing pipeline")
+![alt text](https://github.com/viadee/bpmn.ai/blob/master/spark-importer/doc/pipeline-process.png "Spark processing pipeline")
 
 The following lists show the steps from top to bottom the data is passing through for each level:
 
