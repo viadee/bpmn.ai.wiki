@@ -51,7 +51,7 @@ This opens the configuration file in your default text editor. Change it so it m
 	    #   - group-name2
 	    # instance-profile-name:
 	    tags:
-			- viadee Projektnummer,9312 # used to allocate the AWS consts in viadee
+		- viadee Projektnummer,9312 # used to allocate the AWS costs in viadee
 	    #   - key2, value2  # leading/trailing spaces are trimmed
 	    #   - key3,  # value will be empty
 	    # min-root-ebs-size-gb: <size-gb>
@@ -61,14 +61,14 @@ This opens the configuration file in your default text editor. Change it so it m
 	    # user-data: /path/to/userdata/script
 	
 	launch:
-	  num-slaves: 1 # how many salves should be launched in t he cluster?
-	  install-hdfs: True # Istall and cond´figure Hadoop cluster as well
+	  num-slaves: 1 # how many salves should be launched in the cluster?
+	  install-hdfs: True # Install and configure Hadoop cluster as well
 	  # install-spark: False
 	
 	debug: false
 ```
 
-These are the default settings for Flintrock. But single parameters can be orverwritten when launching a cluster.
+These are the default settings for Flintrock. But single parameters can be overwritten when launching a cluster.
 
 
 ## Launch a cluster
@@ -78,7 +78,7 @@ A cluster according to the default configuration can be launched by running
 	
 When the command is finished is gives you the hostname of the master server.
 
-If you e.g. want to launch a different instance type or njumber of slaves you can also run the following command to overwrite the default settings
+If you e.g. want to launch a different instance type or number of slaves you can also run the following command to overwrite the default settings
 
 	flintrock launch <cluster-name> --ec2-instance-type m5.2xlarge --num-slaves 2
 
@@ -90,7 +90,7 @@ To login to the master of the cluster via ssh you can simply run
 ## Upload files to the cluster 
 
 ### Upload the Spark application jar
-In order for the application to run on the Spark cluster, you need to disibute the applcation jar to all nodes. Thios can easiky be done by using the following command
+In order for the application to run on the Spark cluster, you need to distribute the applcation jar to all nodes. Thios can easiky be done by using the following command
 
 	flintrock copy-file <cluster-name> <path_to_spark-importer.jar> /home/ec2-user/
 
@@ -101,7 +101,7 @@ As we are using the Hadoop cluster for input and output data we need to upload t
 
 It is more stable to first copy the file onto the master and then into the HDFS from there. To upload the input data run the following command
 
-	scp -i <path_to_the_bpmnai-keypair.pem_file> -r <path_to_input_data> ec2_user@<ec2-cluster-master-hostname>:/home/ec2-user/
+	scp -i <path_to_the_bpmn.ai-keypair.pem_file> -r <path_to_input_data> ec2_user@<ec2-cluster-master-hostname>:/home/ec2-user/
 
 Now we need to create directories in the Hadoop file system (HDFS) and copy the input data into it. You need to login to the cluster master server and run the following commands on it.
 
