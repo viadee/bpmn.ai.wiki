@@ -1,0 +1,2 @@
+bpmn.ai is built to harvest low hanging fruits with ML.
+Starting is easy. Take a look at the [tutorial](https://github.com/viadee/bpmn.ai/wiki/Tutorial-for-Spark-Importer), to get your Camunda event history into a ML table.
