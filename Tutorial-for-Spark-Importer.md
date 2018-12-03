@@ -2,7 +2,7 @@ This tutorial explains how data from the Camunda process engine can be preproces
 
 ## 1. Preparations and Required Software
 The following installations have to be done in advance:
-*  Java 8 (JRE, JDK)
+*  Java **8** (JRE, JDK)
 *  Development environment (Eclipse or IntelliJ)
 *  Maven
 *  Hadoop (only required for Windows, follow [this tutorial](https://jaceklaskowski.gitbooks.io/mastering-apache-spark/spark-tips-and-tricks-running-spark-windows.html))
@@ -33,6 +33,7 @@ In the following step the exported file will be preprocessed with the help of th
 -fs "%PATH_TO_ROOT_FOLDER%\tutorials\spark importer\camundaExport.csv" -fd "%PATH_TO_ROOT_FOLDER%\tutorials\spark importer" -d ";" -of "csv"
 ```
 If you extracted data from your own Camunda database, adjust the file path accordingly.
+
 **VM Arguments:**
 
 ```
