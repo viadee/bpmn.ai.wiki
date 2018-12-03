@@ -1,8 +1,6 @@
 
 
-The following section of this tutorial explains how a new Spark application can be created by integrating the spark importer pipeline in a new java project and adding new customized steps to the pipeline.
-
-
+This second tutorial provides you with the necessary knowledge to deviate from the standard spark importer pipeline that you got familiar with in the [first tutorial](/viadee/bpmn.ai/wiki/Tutorial-for-a-new-Spark-App). The following sections explain how a new Spark application can be created by integrating the spark importer pipeline in a new java project and adding **customized** steps to the pipeline.
 
 ## 1. Create a new java project and integrate the Spark Importer
 
@@ -66,13 +64,23 @@ An important part of *bpmn.ai* is to use the preprocessed data for the data mini
 First a new java class has to be created and the step has to be implemented (e.g. class name: CheckApprovedStep). The respective column name (in this case *approved*) has to be passed as a parameter via the configuration file.
 
 ```java
-public Dataset<Row> runPreprocessingStep(Dataset<Row> dataset, boolean writeStepResultIntoFile, String dataLevel,Map<String, Object> parameters) {
-	if (parameters == null) {
-		SparkImporterLogger.getInstance().writeWarn("No parameters found");
-		return dataset;
-	}
-	String colName = (String) parameters.get("column");
-	return dataset.withColumn("approved2", functions.when(dataset.col(colName).equalTo("true"), "OK").otherwise("NOT OK"));
+import de.viadee.ki.sparkimporter.processing.interfaces.PreprocessingStepInterface;
+import de.viadee.ki.sparkimporter.util.SparkImporterLogger;
+import org.apache.spark.sql.Dataset;
+import org.apache.spark.sql.Row;
+import org.apache.spark.sql.functions;
+import java.util.Map;
+
+public class CheckApprovedStep implements PreprocessingStepInterface {
+
+    public Dataset<Row> runPreprocessingStep(Dataset<Row> dataset, boolean writeStepResultIntoFile, String dataLevel,Map<String, Object> parameters) {
+        if (parameters == null) {
+            SparkImporterLogger.getInstance().writeWarn("No parameters found");
+            return dataset;
+        }
+        String colName = (String) parameters.get("column");
+        return dataset.withColumn("approved2", functions.when(dataset.col(colName).equalTo("true"), "OK").otherwise("NOT OK"));
+    }
 }
 ```
 
@@ -89,7 +97,7 @@ public class Application {
     
     public static void main(String[] args){
 
-        CSVImportAndProcessingRunner runner = new CSVImportAndProcessingRunner()		
+        CSVImportAndProcessingRunner runner = new CSVImportAndProcessingRunner();		
         try {
             runner.run(args);
         } catch (FaultyConfigurationException e) {
