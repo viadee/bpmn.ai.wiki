@@ -1,6 +1,6 @@
 
 
-This second tutorial provides you with the necessary knowledge to deviate from the standard spark importer pipeline that you got familiar with in the [first tutorial](/viadee/bpmn.ai/wiki/Tutorial-for-a-new-Spark-App). The following sections explain how a new Spark application can be created by integrating the spark importer pipeline in a new java project and adding **customized** steps to the pipeline.
+This second tutorial provides you with the necessary knowledge to deviate from the standard spark importer pipeline that you got familiar with in the [first tutorial](/viadee/bpmn.ai/wiki/Tutorial-for-Spark-Importer). The following sections explain how a new Spark application can be created by integrating the spark importer pipeline in a new java project and adding **customized** steps to the pipeline.
 
 ## 1. Create a new java project and integrate the Spark Importer
 
