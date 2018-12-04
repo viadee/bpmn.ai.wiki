@@ -56,7 +56,7 @@ Parameter                 | Description	                | mandatory
 --------------------------|-----------------------------|----------------------
 -kb or --kafka-broker     | server and port of the Kafka instance to query for data | yes
 -fd or --file-destination | The name of the target folder, where the received data should be stored to (e.g. a local folder or a hdfs target). | yes
--bm or --batch-mode.      | in batch mode the application stops receiving data, once every queue has returned zero entries at least aonce during the stream. Otherwise it keeps the stream running until it is aborted. | no (default is false)
+-bm or --batch-mode.      | in batch mode the application stops receiving data, once every queue has returned zero entries at least aonce during the stream. Otherwise it keeps the stream running until it is aborted. | yes
 -sr or --step-results     | Defines if intermediate results be written into CSV files. | no (default is false)
 -wd or --working-directory| Folder where the configuration files are stored or should be stored. | no (default is the current directory)
 -ld or --log-directory| Folder where the log files should be stored. | no (default is the current directory)
