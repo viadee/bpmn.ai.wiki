@@ -66,7 +66,7 @@ Next the pom.xml file must be adapted. Therefore, one has to create the dependen
 
 ## 2  Import data to Kafka
 
-In the new application we then first setup Zookeeper and Kafka and start a new server, that can be used to store the Camunda data. Since you do not have a Camunda database available yet, you can use the provided data [processInstance.json]() and [variableUpdate.json](). In the next step we have to create topics for the process instance and variable update data. After setting up a producer kafka can be filled with the two data tables.
+In the new application we then first setup Zookeeper and Kafka and start a new server, that can be used to store the Camunda data. Since you do not have a Camunda database available yet, you can use the provided data [processInstance.json](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/processInstance.json) and [variableUpdate.json](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/variableUpdate.json). In the next step we have to create topics for the process instance and variable update data. After setting up a producer kafka can be filled with the two data tables.
 
 ```java
 public class App {
