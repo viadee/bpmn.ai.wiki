@@ -143,6 +143,8 @@ In the next step we can user the KafkaImportApplication to store the data locall
 
 As a last step the data can be prepocessed using the KafkaProcessingApplication. Therefore we use the following run configuration:
 
-`Program arguments: -fs "%PATH_TO_ROOT_FOLDER%" -fd "%PATH_TO_ROOT_FOLDER%" -d ";"`
+`Program arguments: -fs "%PATH_TO_ROOT_FOLDER%" -fd "%PATH_TO_ROOT_FOLDER%" -d ";" -of "csv"`
 
 `VM arguments: -Dspark.master=local[*]`
+
+To verify your results you can compare it with the [resultKafka.csv](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/resultKafka.csv).
