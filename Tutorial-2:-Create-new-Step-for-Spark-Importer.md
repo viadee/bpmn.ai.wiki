@@ -2,51 +2,31 @@
 
 This second tutorial provides you with the necessary knowledge to deviate from the standard spark importer pipeline that you got familiar with in the [first tutorial](/viadee/bpmn.ai/wiki/Tutorial-for-Spark-Importer). The following sections explain how a new Spark application can be created by integrating the spark importer pipeline in a new java project and adding **customized** steps to the pipeline.
 
-## 1. Create a new java project and integrate the Spark Importer
+# 1. Create a new java project and integrate the Spark Importer
 
-First, a new Maven project has to be created in the provided workspace. The Group Id and Version has to be set as follows:
+First, a new Java project has to be created.
 
-`Group Id: de.viadee.ki`
-`Version: 1.0.0-SNAPSHOT`
-
-whereas the Artifact ID can be chosen arbitrarily.
-
-Next the file pom.xml must be adapted. Therefore, one has to create the dependency to the spark-importer and include the viadee-snapshot repository.
+In order to build your own pipeline and run it, you need to add the spark-importer as a dependency to your project.
 
 ```
-<repositories>
-        <repository>
-            <id>viadee-snapshots</id>
-            <name>viadee Snapshots</name>
-            <url>http://nexus.intern.viadee.de/repository/maven-snapshots/</url>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
-        <repository>
-            <id>viadee-releases</id>
-            <name>viadee releases</name>
-            <url>http://nexus.intern.viadee.de/repository/maven-releases/</url>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-        </repository>
-</repositories>
+<dependency>
+	<groupId>de.viadee</groupId>
+	<artifactId>spark-importer</artifactId>
+	<version>1.0-SNAPSHOT</version>
+</dependency>
 ```
 
+Is it deployed in the Sonatype repository which can be added via the following snippet.
+
 ```
-<dependencies>
-    <dependency>
-        <groupId>de.viadee.ki</groupId>
-        <artifactId>spark-importer</artifactId>
-        <version>1.0-SNAPSHOT</version>
-    </dependency>
-</dependencies>
+<repository>
+	<id>OSS Sonatype</id>
+	<name>OSS Sonatype repo</name>
+	<url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</repository>
 ```
 
-
-
-## 2. Create project specific step
+# 2. Create a project specific step
 
 In the following we will implement a new step and integrate it into the pipeline.
 
@@ -86,7 +66,7 @@ public class CheckApprovedStep implements PreprocessingStepInterface {
 
 
 
-## 3. Run application
+# 3. Run the application
 
 In order to add a new step to the pipeline, the default configuration has to be used. For this reason, the default pipeline must be executed once to create this configuration. Then the new step can be integrated.
 
