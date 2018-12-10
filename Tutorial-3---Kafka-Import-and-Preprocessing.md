@@ -135,7 +135,7 @@ If you now run the application, the kafka will be filled with data on the follow
 
 In the next step we can user the KafkaImporterApplication to store the data locally. Therefore we use the following run configuration.
 
-`Program arguments: -kb "127.0.0.1:19092" -fd "%PATH_TO_ROOT_FOLDER%" -bm "true"`
+`Program arguments: -kb "127.0.0.1:19092" -fd "%PATH_TO_ROOT_FOLDER%" -bm "true" -sr "true"`
 
 `VM arguments: -Dspark.master=local[*]`
 
