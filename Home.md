@@ -30,6 +30,7 @@ We are currently collecting feedback and prioritising ideas for further developm
 * We plan to integrate approaches from the Explainable AI (XAI) such as [Anchors](https://github.com/viadee/javaAnchorExplainer) into the application process.
 
 # Components
+![](https://github.com/viadee/bpmn.ai/blob/master/spark-importer/doc/TutorialOverview.png)
 
 ## Spark-Importer
 
@@ -42,7 +43,9 @@ The following applications are available:
 
 Each of these applications serves a different purpose.
 
-A tutorial and examples of the applications can be found in the [Wiki](https://github.com/viadee/bpmn.ai/wiki/Tutorial-for-Spark-Importer).
+# Tutorials
+Tutorials and examples of the applications can be found in the [Wiki](https://github.com/viadee/bpmn.ai/wiki/Tutorial-for-Spark-Importer).
+
 
 ### Data pipeline
 
