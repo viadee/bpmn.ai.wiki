@@ -1,4 +1,4 @@
-This tutorial serves to test the *KafkaImportApplication* and the *KafkaProcessingApplication* without having a Camunda database available. Therefore a new java application will be created  that is able to receive data in json format and then import it to a Apache Kafka with the help of the *KafkaImportApplication*. Afterwards the kafka data will be preprocessed using the *KafkaProcessingApplication*.
+This tutorial serves to test the *KafkaImportApplication* and the *KafkaProcessingApplication* without having a Camunda database available. Therefore a new java application will be created that is able to receive data in json format and then store it on a Kafka server. Using the *KafkaImportApplication* the data will then be imported to Spark and finally preprocessed with the help of the *KafkaProcessingApplication*.
 
 ## 1 Create a new java project and integrate the Spark Importer
 
