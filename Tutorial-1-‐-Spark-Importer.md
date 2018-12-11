@@ -30,7 +30,7 @@ In the following step the exported file will be preprocessed with the help of th
 **Program Arguments:**
 
 ```arg
--fs "%PATH_TO_ROOT_FOLDER%\tutorials\spark importer\camundaExport.csv" -fd "%PATH_TO_ROOT_FOLDER%\tutorials\spark importer" -d ";" -of "csv"
+-fs "./tutorials/spark importer/camundaExport.csv" -fd "./tutorials/spark importer" -d ";" -of "csv"
 ```
 If you extracted data from your own Camunda database, adjust the file path accordingly.
 
