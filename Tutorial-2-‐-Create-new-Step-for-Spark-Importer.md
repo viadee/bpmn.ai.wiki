@@ -93,7 +93,7 @@ After setting the program arguments and VM arguments in the run configuration th
 **Program Arguments:**
 
 ```arg
--fs "camundaExport.csv" -fd ".\workspace" -d ";" -of "csv"
+-fs "camundaExport.csv" -fd "./workspace" -d ";" -of "csv"
 ```
 
 **VM Arguments:**
