@@ -8,7 +8,7 @@ If you have not done this so far, clone the spark-importer repository and import
 
 In the next step we can user the *KafkaImporterApplication* to retrieve data out of Kafka and store them locally. Therefore we use the following run configuration.
 
-`Program arguments: -kb "127.0.0.1:19092" -fd "%PATH_TO_ROOT_FOLDER%" -bm "true" -sr "true"`
+`Program arguments: -kb "127.0.0.1:19092" -fd "%PATH_TO_ROOT_FOLDER%" -bm "true"
 
 `VM arguments: -Dspark.master=local[*]`
 
