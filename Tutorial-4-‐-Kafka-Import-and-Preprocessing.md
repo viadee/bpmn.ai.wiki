@@ -10,7 +10,7 @@ In the next step we can user the *KafkaImporterApplication* to retrieve data out
 
 `Program arguments: -kb "127.0.0.1:19092" -fd "%PATH_TO_ROOT_FOLDER%" -bm "true"
 
-`VM arguments: -Dspark.master=local[*]`
+`VM arguments: -Dspark.master="local[*]"`
 
 ## 3. Process Kafka data
 
@@ -18,4 +18,4 @@ As a last step the data can be prepocessed using the KafkaProcessingApplication.
 
 `Program arguments: -fs "%PATH_TO_ROOT_FOLDER%" -fd "%PATH_TO_ROOT_FOLDER%" -d ";"`
 
-`VM arguments: -Dspark.master=local[*]`
+`VM arguments: -Dspark.master="local[*]"`
