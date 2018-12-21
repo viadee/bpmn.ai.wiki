@@ -37,7 +37,7 @@ If you extracted data from your own Camunda database, adjust the file path accor
 **VM Arguments:**
 
 ```
--Dspark.master=local[*]
+-Dspark.master="local[*]"
 ```
 
 Your working directory should now contain a result folder containing the preprocessed data in csv and parquet format. To compare your results, the [result](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result.csv) file can also be found in the tutorial folder. Beside this file a default configuration file is generated listing all steps that have been performed during the last run. If you want to modify certain steps or add new steps, you have to adjust this file accordingly and run the application again.

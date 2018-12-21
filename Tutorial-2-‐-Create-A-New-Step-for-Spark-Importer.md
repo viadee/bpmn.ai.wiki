@@ -12,18 +12,8 @@ In order to build your own pipeline and run it, you need to add the spark-import
 <dependency>
 	<groupId>de.viadee</groupId>
 	<artifactId>spark-importer</artifactId>
-	<version>1.0-SNAPSHOT</version>
+	<version>1.0.0</version>
 </dependency>
-```
-
-Is it deployed in the Sonatype repository which can be added via the following snippet.
-
-```
-<repository>
-	<id>OSS Sonatype</id>
-	<name>OSS Sonatype repo</name>
-	<url>https://oss.sonatype.org/content/repositories/snapshots</url>
-</repository>
 ```
 
 # 2. Create a project specific step
@@ -99,7 +89,7 @@ After setting the program arguments and VM arguments in the run configuration th
 **VM Arguments:**
 
 ```
--Dspark.master=local[*]
+-Dspark.master="local[*]"
 ```
 
 The configuration file is now in the folder of your project. The new step can now be integrated into the pipeline as follows:
