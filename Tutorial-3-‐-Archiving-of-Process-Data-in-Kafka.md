@@ -18,6 +18,11 @@ First, we define where the Polling Client should store the data it has retrieved
 
 You can omit this property if you have no Kafka instance running yet (no process data will be stored then).
 
+Keep in mind that - depending on its retention policy - your Kafka server might discard messages after a defined time period.
+In the context of this tutorial, a high retention value is recommended. You can set it on your Kafka server via using the corresponding shell script:
+```bash
+bin/kafka-configs.sh --bootstrap-server localhost:9092 --entity-type brokers --entity-default --alter --add-config log.retention.hours=1073741824
+```
 Next, set environment variables corresponding to the chosen polling mode.
 
 #### REST Polling
@@ -51,6 +56,11 @@ Since you cloned the spark-importer repository already, you can now build the [k
 Two JSON based data sources are provided to be imported to Kafka: The *processInstances.json* contains 7 entries to be processed, the *variableUpdate.json* consists of 36 variable updates to be processed.
 
 By running the *KafkaProducerApp*, kafka will be filled with data on server defined in the app: "127.0.0.1:19092".
+Keep in mind that - depending on its retention policy - your Kafka server might discard messages after a defined time period.
+In the context of this tutorial, a high retention value is recommended. You can set it on your Kafka server via using the corresponding shell script:
+```bash
+bin/kafka-configs.sh --bootstrap-server localhost:9092 --entity-type brokers --entity-default --alter --add-config log.retention.hours=1073741824
+```
 
 
 ## 3. Next steps
