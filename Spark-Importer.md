@@ -61,6 +61,7 @@ Parameter                 | Description	                | mandatory
 -wd or --working-directory| Folder where the configuration files are stored or should be stored. | no (default is the current directory)
 -ld or --log-directory| Folder where the log files should be stored. | no (default is the current directory)
 -pf or --process-filter | The pipeline can be executed for a reduced datset of a specific processDefinitionId | no (default are all processes) 
+-of or --output-format    | In which format should the result be written (parquet or csv and parquet). | no (default is parquet)
 
 ## Kafka Processing
 
