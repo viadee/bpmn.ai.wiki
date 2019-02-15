@@ -12,7 +12,7 @@ Afterwards, clone the repository and import the files into your preferred IDE (n
 ## 2. Export Camunda data
 If you do not have a Camunda database available yet, you can skip this step and use the example file [camundaExport](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/camundaExport.csv) as a data basis.
 
-To export the data from Camunda the tables *ACT_HI_PROCINST* and *ACT_HI_WARINST* have to be selected from the Camunda h2 database. For example the tool [razorsql](https://razorsql.com/) can be used for this.
+To export the data from Camunda the tables *ACT_HI_PROCINST* and *ACT_HI_VARINST* have to be selected from the Camunda h2 database. For example the tool [razorsql](https://razorsql.com/) can be used for this.
 
 The SQL statement for exporting the data from Camunda is as follows:
 
