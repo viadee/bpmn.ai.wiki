@@ -43,7 +43,7 @@ The following applications are available:
 Each of these applications serves a different purpose.
 
 # Tutorials
-Tutorials and examples of the applications can be found in the [Wiki](https://github.com/viadee/bpmn.ai/wiki/Tutorial-for-Spark-Importer).
+Tutorials and examples of the applications can be found in the [Wiki](https://github.com/viadee/bpmn.ai/wiki/Tutorial-1-‐-Spark-Importer).
 The graphic below shows the different tutorials and how they are related to the different components of bpmn.ai.
 ![](https://github.com/viadee/bpmn.ai/blob/master/spark-importer/doc/tutorialOverview.png)
 
