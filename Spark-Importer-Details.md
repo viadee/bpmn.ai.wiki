@@ -12,52 +12,48 @@ The following lists show the steps from top to bottom the data is passing throug
 
 ### Process level
 
-Step							| Step type
---------------------------|------------
-[DataFilter](#datafilter-user-config)					| user config
-[ColumnRemove](#columnremove-user-config)					| user config
-[ReduceColumns](#reducecolumns-generic) 				| generic	 
-[VariableFilter](#variablefilter-user-config)				| user config	 
-[VariableNameMapping](#variablenamemapping-user-config)			| user config	
-[DetermineVariableTypes](#determinevariabletypes-generic)   	| generic
-[VariablesTypeEscalation](#variablestypeescalation-generic)		| generic
-[AggregateVariableUpdates](#aggregatevariableupdates-generic)	| generic
-[AddVariablesColumns](#addvariablescolumns-generic)			| generic
-[AggregateProcessInstances](#aggregateprocessinstances-generic)	| generic
-[CreateColumnsFromJson](#createcolumnsfromjson-generic)	| generic
-[JsonVariableFilter](#jsonvariablefilter-generic)	| user config
-[AddReducedColumnsToDataset](#addreducedcolumnstodataset-generic)	| generic
-[ColumnHash](#columnhash-user-config) 			      	| user config
-[TypeCast](#typecast-user-config) 			      	| user config
-[MatchBrandsStep](#matchbrands-user-config)         | user config
-[AddGeodataStep](#addgeodata-user-config)           | user config
-[WriteToDisc](#writetodisc-generic)					| generic
+Step							| Substeps   |  Step type
+------------------|------------|------------
+[DataFilter](#datafilter-user-config)	|				| user config
+[ColumnRemove](#columnremove-user-config) |					| user config
+[ReduceColumns](#reducecolumns-generic) | 				| generic
+DetermineProcessVariables | [VariableFilter](#variablefilter-user-config) | user config 
+- | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
+- | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
+- | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| generic
+- | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
+[AddVariableColumns](#addvariablecolumns-generic) | 			| generic
+[AggregateProcessInstances](#aggregateprocessinstances-generic) |	| generic
+CreateColumnsFromJson | [CreateColumnsFromJson](#createcolumnsfromjson-generic) | generic
+- | [JsonVariableFilter](#jsonvariablefilter-generic) 	| user config
+[AddReducedColumnsToDataset](#addreducedcolumnstodataset-generic) |	| generic
+[ColumnHash](#columnhash-user-config) |			      	| user config
+[TypeCast](#typecast-user-config) |  			      	| user config
+[WriteToDisc](#writetodisc-generic)	|				| generic
 
 ### Activity level
 
-Step							| Step type
---------------------------|------------
-[DataFilter](#datafilter-user-config)					| user config
-[ColumnRemove](#columnremove-user-config)					| user config
-[ReduceColumns](#reducecolumns-generic) 				| generic	 
-[VariableFilter](#variablefilter-user-config)				| user config	 
-[VariableNameMapping](#variablenamemapping-user-config)			| user config	
-[DetermineVariableTypes](#determinevariabletypes-generic)   	| generic
-[VariablesTypeEscalation](#variablestypeescalation-generic)		| generic
-[AggregateVariableUpdates](#aggregatevariableupdates-generic)	| generic
-[AddVariablesColumns](#addvariablescolumns-generic)			| generic
-[AggregateActivityInstances](#aggregateactivityinstances-generic)	| generic
-[CreateColumnsFromJson](#createcolumnsfromjson-generic)	| generic
-[JsonVariableFilter](#jsonvariablefilter-generic)	| user config
-[FillActivityInstancesHistory](#fillactivityinstanceshistory-generic)	| generic	
-[AddReducedColumnsToDataset](#addreducedcolumnstodataset-generic)	| generic
-[ColumnHash](#columnhash-user-config) 			      	| user config
-[TypeCast](#typecast-user-config) 			      	| user config
-[WriteToDisc](#writetodisc-generic)					| generic
-
+Step							| Substeps   | Step type
+------------------|------------|------------
+[DataFilter](#datafilter-user-config) |					| user config
+[ColumnRemove](#columnremove-user-config) |					| user config
+[ReduceColumns](#reducecolumns-generic) |				| generic	 
+DetermineProcessVariables | [VariableFilter](#variablefilter-user-config) | user config 
+- | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
+- | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
+- | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| generic
+- | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
+[AddVariableColumns](#addvariablecolumns-generic) | 			| generic
+[AggregateActivityInstances](#aggregateactivityinstances-generic) |	| generic
+CreateColumnsFromJson | [CreateColumnsFromJson](#createcolumnsfromjson-generic) | generic
+- | [JsonVariableFilter](#jsonvariablefilter-generic) |	user config
+[FillActivityInstancesHistory](#fillactivityinstanceshistory-generic) |	| generic	
+[AddReducedColumnsToDataset](#addreducedcolumnstodataset-generic) |	| generic
+[ColumnHash](#columnhash-user-config) |			      	| user config
+[TypeCast](#typecast-user-config) |			      	| user config
+[WriteToDisc](#writetodisc-generic)	|				| generic
 
 Each step is now described in more detail and a (to a minimum reduced) example is used to better illustrate it.
-
 
 ### DataFilter (user config)
 If the configuration contains a filter query (e.g. by limiting the processing only to one process definition id, it is applied in this step to reduce the input data.
@@ -98,7 +94,6 @@ The filter query can be passed exemplary to the step as a parameter as follows:
 	}
 },
 ```
-
 
 ### ColumnRemove (user config)
 
@@ -318,7 +313,7 @@ processInstanceId  	| variableName  |  serializer | text | long |  double  |  re
 2						| b             | boolean     |      | 0    |          | 1         | 14000000
 2						| c             | double      |      |      | 1.5      | 0         | 15000000
 
-### AddVariablesColumns (generic)
+### AddVariableColumns (generic)
 At this point we determined the last value of each variable for each process instance. Now for each variable a respective column is added and the data for each process instance is filled accordingly.
 
 As an example let's assume the following data is the input for this step:
