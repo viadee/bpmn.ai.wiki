@@ -1,4 +1,4 @@
-# viadee Spark BPMN process data importer details
+# viadee bpmn.ai pipeline details
 
 This document describes the steps that are implemented in the Spark Importer application to get more in-depth understanding of the application.
 
