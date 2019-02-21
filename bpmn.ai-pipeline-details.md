@@ -18,14 +18,13 @@ Step							| Substeps   |  Step type
 [ColumnRemove](#columnremove-user-config) |					| user config
 [ReduceColumns](#reducecolumns-generic) | 				| generic
 DetermineProcessVariables | [VariableFilter](#variablefilter-user-config) | user config 
-- | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
-- | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
-- | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| generic
-- | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
+&nbsp; | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
+&nbsp; | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
+&nbsp; | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| &&nbsp; | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
 [AddVariableColumns](#addvariablecolumns-generic) | 			| generic
 [AggregateProcessInstances](#aggregateprocessinstances-generic) |	| generic
 CreateColumnsFromJson | [CreateColumnsFromJson](#createcolumnsfromjson-generic) | generic
-- | [JsonVariableFilter](#jsonvariablefilter-generic) 	| user config
+&nbsp; | [JsonVariableFilter](#jsonvariablefilter-generic) 	| user config
 [AddReducedColumnsToDataset](#addreducedcolumnstodataset-generic) |	| generic
 [ColumnHash](#columnhash-user-config) |			      	| user config
 [TypeCast](#typecast-user-config) |  			      	| user config
@@ -39,14 +38,14 @@ Step							| Substeps   | Step type
 [ColumnRemove](#columnremove-user-config) |					| user config
 [ReduceColumns](#reducecolumns-generic) |				| generic	 
 DetermineProcessVariables | [VariableFilter](#variablefilter-user-config) | user config 
-- | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
-- | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
-- | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| generic
-- | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
+&nbsp; | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
+&nbsp; | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
+&nbsp; | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| generic
+&nbsp; | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
 [AddVariableColumns](#addvariablecolumns-generic) | 			| generic
 [AggregateActivityInstances](#aggregateactivityinstances-generic) |	| generic
 CreateColumnsFromJson | [CreateColumnsFromJson](#createcolumnsfromjson-generic) | generic
-- | [JsonVariableFilter](#jsonvariablefilter-generic) |	user config
+&nbsp; | [JsonVariableFilter](#jsonvariablefilter-generic) |	user config
 [FillActivityInstancesHistory](#fillactivityinstanceshistory-generic) |	| generic	
 [AddReducedColumnsToDataset](#addreducedcolumnstodataset-generic) |	| generic
 [ColumnHash](#columnhash-user-config) |			      	| user config
