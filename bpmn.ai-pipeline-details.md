@@ -20,7 +20,8 @@ Step							| Substeps   |  Step type
 DetermineProcessVariables | [VariableFilter](#variablefilter-user-config) | user config 
 &nbsp; | [VariableNameMapping](#variablenamemapping-user-config)			| user config	 
 &nbsp; | [DetermineVariableTypes](#determinevariabletypes-generic)    	| generic
-&nbsp; | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| &&nbsp; | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
+&nbsp; | [VariablesTypeEscalation](#variablestypeescalation-generic) 		| generic
+&nbsp; | [AggregateVariableUpdates](#aggregatevariableupdates-generic) 	| generic
 [AddVariableColumns](#addvariablecolumns-generic) | 			| generic
 [AggregateProcessInstances](#aggregateprocessinstances-generic) |	| generic
 CreateColumnsFromJson | [CreateColumnsFromJson](#createcolumnsfromjson-generic) | generic
