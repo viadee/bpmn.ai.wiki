@@ -1,5 +1,3 @@
-# viadee Spark BPMN process data importer
-
 This project contains three Apache Spark applications that serve the task of taking data from Camunda engine and aggreating them to a data mining table containing one line per process instance including additional columns for every process variable. This data mining table is then used to train a machine learning algorithm in order to predict certain events of the process in the future.
 
 The following applications three applications are available:
