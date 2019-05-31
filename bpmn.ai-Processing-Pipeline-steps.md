@@ -1,5 +1,3 @@
-# bpmn.ai Processing Pipeline steps
-
 This document describes the steps that are implemented in the Spark Importer application to get more in-depth understanding of the application.
 
 ## Data processing steps
