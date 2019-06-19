@@ -357,7 +357,7 @@ In order to run the application with spark-submit you first need to package the 
 
 Then you can run the spark-submit command from the bin folder of your Apache Spark installation by referencing the created JAR file and the Spark application class you would like to run including its parameters.
 
-	bin/spark-submit --class de.viadee.ki.sparkimporter.SparkImporterCSVApplication --master "local[*]" --deploy-mode client --name ViadeeSparkImporter <path_to_packaged_jar> -fs <path_to_input_csv> -fd <path_to_target_folder_for_results> -d <field_delimiter>
+	bin/spark-submit --class de.viadee.ki.sparkimporter.SparkImporterCSVApplication --master "local[*]" --deploy-mode client --name ViadeeSparkImporter <path_to_packaged_jar_with_dependencies> -fs <path_to_input_csv> -fd <path_to_target_folder_for_results> -d <field_delimiter>
 
 ## More details
 For more details and in-depth infomation on the Spark importer application please see [this document](/viadee/bpmn.ai/wiki/Spark-Importer-Details).
