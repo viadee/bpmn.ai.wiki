@@ -64,4 +64,4 @@ bin/kafka-configs.sh --bootstrap-server localhost:9092 --entity-type brokers --e
 
 
 ## 3. Next steps
-In the fourth tutorial ["Kafka Import and Preprocessing"](https://github.com/viadee/bpmn.ai/wiki/Tutorial-4-%E2%80%90-Kafka-Import-and-Preprocessing), we will look at how to import and preprocess the data in Spark.
+In the fourth tutorial ["Kafka Import and Preprocessing"](/viadee/bpmn.ai/wiki/14_Tutorial-4-%E2%80%90-Kafka-Import-and-Preprocessing), we will look at how to import and preprocess the data in Spark.
