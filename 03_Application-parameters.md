@@ -329,4 +329,4 @@ Example:
 Section reserved for settings related to the machine learning model.
 
 ## More details
-For more details and in-depth information on the Spark importer application please see [this document](/viadee/bpmn.ai/wiki/Spark-Importer-Details).
+For more details and in-depth information on the Spark importer application please see [this document](/viadee/bpmn.ai/wiki/04_bpmn.ai-Processing-Pipeline-steps).
