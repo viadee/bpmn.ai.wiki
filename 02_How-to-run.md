@@ -8,11 +8,11 @@ When specifying paths as parameters it is important to use paths from inside the
 The Docker container will automatically use all CPUs available to Docker.
 
 	docker run -it \
-		-v <local_folder_to_map_into_docker_container>:<mapping_path_inside_docker_container> \
+		-v <local_folder_to_map_into_docker_container>:/data \
 		viadee/bpmn.ai:latest \
 		de.viadee.ki.sparkimporter.SparkImporterCSVApplication \
-		-fs <path_to_input_csv_using_path_inside_docker_container> \
-		-fd <path_to_target_folder_for_results_using_path_inside_docker_container> \
+		-fs /data/<path_to_input_csv_using_path_inside_docker_container> \
+		-fd /data/<path_to_target_folder_for_results_using_path_inside_docker_container> \
 		-d <field_delimiter>
 		
 All application parameters available in each bpmn.ai application can be found in [this document](/viadee/bpmn.ai/wiki/03_Application-parameters).
