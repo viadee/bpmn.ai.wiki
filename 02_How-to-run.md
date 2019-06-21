@@ -17,6 +17,8 @@ The Docker container will automatically use all CPUs available to Docker.
 		
 All application parameters available in each bpmn.ai application can be found in [this document](/viadee/bpmn.ai/wiki/03_Application-parameters).
 
+Make sure to run the applciation twice if no configuration file was existing during first run, as then it will only create the configuration file, but not do the complete processing.
+
 ## Run with spark-submit
 In order to run the application with spark-submit you first need to package the applcation to a JAR file with maven.
 
@@ -35,6 +37,8 @@ Then you can run the spark-submit command from the bin folder of your Apache Spa
 		-d <field_delimiter>
 		
 All application parameters available in each bpmn.ai application can be found in [this document](/viadee/bpmn.ai/wiki/03_Application-parameters).
+
+Make sure to run the applciation twice if no configuration file was existing during first run, as then it will only create the configuration file, but not do the complete processing.
 
 ## Setup and run in IntelliJ / Eclipse
 In order for the SparkImporterApplications to run in IntelliJ the run configuration needs to be amended.
@@ -59,3 +63,5 @@ Here you define the parameters of the respective Spark application. You need to 
 Now you can run the application via the run configuration.
 
 All application parameters available in each bpmn.ai application can be found in [this document](/viadee/bpmn.ai/wiki/03_Application-parameters).
+
+Make sure to run the applciation twice if no configuration file was existing during first run, as then it will only create the configuration file, but not do the complete processing.
