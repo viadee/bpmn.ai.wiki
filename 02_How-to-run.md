@@ -7,7 +7,7 @@ When specifying paths as parameters it is important to use paths from inside the
 
 The Docker container will automatically use all CPUs available to Docker.
 
-	docker run -it \
+	docker run -it --rm \
 		-v <local_folder_to_map_into_docker_container>:/data \
 		viadee/bpmn.ai:latest \
 		de.viadee.ki.sparkimporter.SparkImporterCSVApplication \
