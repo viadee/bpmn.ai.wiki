@@ -4,13 +4,13 @@ This second tutorial provides you with the necessary knowledge to deviate from t
 
 First, a new Java project has to be created.
 
-In order to build your own pipeline and run it, you need to add the spark-importer as a dependency to your project.
+In order to build your own pipeline and run it, you need to add the bpmnai-core as a dependency to your project.
 
 ```
 <dependency>
 	<groupId>de.viadee</groupId>
-	<artifactId>spark-importer</artifactId>
-	<version>1.0.0</version>
+	<artifactId>bpmnai-core</artifactId>
+	<version>1.2.0</version>
 </dependency>
 ```
 
@@ -103,4 +103,4 @@ The configuration file is now in the folder of your project. The new step can no
 },
 ```
 
-When executing the pipeline again, this step is applied to the dataset as well. To compare your output, the result can be found [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/result2.csv) and the complete Application [here](/viadee/bpmn.ai/blob/develop/tutorials/spark%20importer/TestApp).
+When executing the pipeline again, this step is applied to the dataset as well. To compare your output, the result can be found [here](/viadee/bpmn.ai/blob/master/tutorials/spark%20importer/result2.csv) and the complete Application [here](/viadee/bpmn.ai/blob/master/tutorials/spark%20importer/TestApp).

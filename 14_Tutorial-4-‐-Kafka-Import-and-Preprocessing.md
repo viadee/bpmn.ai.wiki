@@ -2,7 +2,7 @@ This tutorial serves to test the *KafkaImportApplication* and the *KafkaProcessi
 
 ## 1. Requirements
 
-If you have not done this so far, clone the spark-importer repository and import the project into your preferred IDE.
+If you have not done this so far, clone the bpmnai-core repository and import the project into your preferred IDE.
 
 ## 2. Import Kafka data
 

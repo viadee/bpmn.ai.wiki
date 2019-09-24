@@ -92,7 +92,7 @@ To login to the master of the cluster via ssh you can simply run
 ### Upload the Spark application jar
 In order for the application to run on the Spark cluster, you need to distribute the applcation jar to all nodes. Thios can easiky be done by using the following command
 
-	flintrock copy-file <cluster-name> <path_to_spark-importer.jar> /home/ec2-user/
+	flintrock copy-file <cluster-name> <path_to_bpmnai-core.jar> /home/ec2-user/
 
 This copies the files into the home directoy of the ec2-user account with which Flintrock logs you in.
 		
@@ -128,12 +128,12 @@ If you are only running one slave you might need to run a slave on the master as
 
 
 ## Submit Spark job
-As we now have the input data uploaded and the result folder created in HDFS and the Spark application jar is uploaded to all nodes we can submit the Spark job. This is done by running the spark-submit command. The command below is an example for running the CSV Importer and Processing Application. The application parameters are descibed in the [README](/viadee/bpmn.ai/blob/develop/spark-importer/README.MD).
+As we now have the input data uploaded and the result folder created in HDFS and the Spark application jar is uploaded to all nodes we can submit the Spark job. This is done by running the spark-submit command. The command below is an example for running the CSV Importer and Processing Application. The application parameters are descibed in the [README](/viadee/bpmn.ai/blob/master/bpmnai-core/README.MD).
 
 
 	spark-submit --class de.viadee.ki.sparkimporter.CSVImportAndProcessingApplication \
 		--master spark://<ec2-cluster-master-hostname>:7077 \
-		--deploy-mode cluster /home/ec2-user/spark-importer-1.0-SNAPSHOT.jar \
+		--deploy-mode cluster /home/ec2-user/bpmnai-core-1.2.0.jar \
 		-fs hdfs://<ec2-cluster-master-hostname>:9000/data/integration_test_file.csv \
 		-fd hdfs://<ec2-cluster-master-hostname>:9000/result -d "|"
 		

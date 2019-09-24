@@ -1,14 +1,14 @@
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 [![Status](https://travis-ci.org/viadee/bpmn.ai.svg?branch=master)](https://travis-ci.org/viadee/bpmn.ai/branches "See test builds")
-[![Sonarcloud Coverage](https://sonarcloud.io/api/project_badges/measure?project=de.viadee:spark-importer&metric=coverage)](https://sonarcloud.io/dashboard?id=de.viadee:spark-importer)
+[![Sonarcloud Coverage](https://sonarcloud.io/api/project_badges/measure?project=de.viadee:bpmnai-core&metric=coverage)](https://sonarcloud.io/dashboard?id=de.viadee:bpmnai-core)
 
-*Read this in other languages: [German](/viadee/bpmn.ai/blob/develop/README.de.md).*
+*Read this in other languages: [German](/viadee/bpmn.ai/blob/master/README.de.md).*
 
 Bpmn.ai describes the approach of preparing and using standard process data for data mining. Bpmn.ai covers the entire pipeline, which means data extraction, transformation and processing of the data, learning a suitable machine learning algorithm and applying the knowledge gained in order to optimize or automate processes: Such process centric Machine Learning Models can be used for wide variety of applications such as e.g. bottleneck analyses, process duration predictions or anomaly detection.
 
 This results in the following overall picture of a Java-focused AI infrastructure [bpmn.ai](https://www.viadee.de/bpmnai), which is very easy to set up and can also be used with large datasets:
 
-![](https://github.com/viadee/bpmn.ai/blob/master/spark-importer/doc/Pipeline.en.png)
+![](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/Pipeline.en.png)
 
 This repository contains the (configurable) data preparation pipeline using Apache Spark. Oftentimes, 80% of the effort of a data mining project is spent on data preparation: If the data source is "known" beforehand and has a stable structure, a lot of things can be reused and everyone benefits from further development.
 
@@ -27,9 +27,9 @@ We are currently collecting feedback and prioritising ideas for further developm
 
 # Components
 
-## Spark-Importer
+## bpmn.ai-core
 
-The Spark Importer contains three Apache Spark applications that are used to translate data from the Camunda engine to a data mining table that consists of one row per process instance with additional columns for each process variable. This data mining table is then used to train a machine learning algorithm to predict certain future events of the process.
+The bpmn.ai core contains three Apache Spark applications that are used to translate data from the Camunda engine to a data mining table that consists of one row per process instance with additional columns for each process variable. This data mining table is then used to train a machine learning algorithm to predict certain future events of the process.
 The following applications are available:
 
 * CSVImportAndProcessingApplication
@@ -41,13 +41,13 @@ Each of these applications serves a different purpose.
 # Tutorials
 Tutorials and examples of the applications can be found in the [Wiki](https://github.com/viadee/bpmn.ai/wiki).
 The graphic below shows the different tutorials and how they are related to the different components of bpmn.ai.
-![](https://github.com/viadee/bpmn.ai/blob/master/spark-importer/doc/tutorialOverview.png)
+![](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/tutorialOverview.png)
 
 ### Data pipeline
 
 The following graphic shows the pipeline through which the data flows from Camunda to the Machine Learning engine. Each of the three applications serves a specific purpose and specific use cases concerning importing, aggregating and transforming data and exporting it from Apache Spark.
 
-![alt text](https://github.com/viadee/bpmn.ai/blob/master/spark-importer/doc/SparkImporterApplicationFlow.png "SparkImporterCSVApplication Pipeline")
+![alt text](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/SparkImporterApplicationFlow.png "SparkImporterCSVApplication Pipeline")
 
 ### CSVImportAndProcessingApplication
 
