@@ -10,7 +10,7 @@ The Docker container will automatically use all CPUs available to Docker.
 	docker run -it --rm \
 		-v <local_folder_to_map_into_docker_container>:/data \
 		viadee/bpmn.ai:latest \
-		de.viadee.bpmnai.core.SparkImporterCSVApplication \
+		de.viadee.bpmnai.core.CSVImportAndProcessingApplication \
 		-fs /data/<path_to_input_csv_using_path_inside_docker_container> \
 		-fd /data/<path_to_target_folder_for_results_using_path_inside_docker_container> \
 		-d <field_delimiter>
