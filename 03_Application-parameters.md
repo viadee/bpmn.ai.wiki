@@ -10,7 +10,7 @@ Each of those applications serves a different purpose.
 
 ## Data pipeline
 The picture below shows the pipeline through which the data flows from Camunda to the Machine Learning engine. Each of the three application serves a specific purpose and use cases around importing into, data aggregation and transformation inside and exporting data from Apache Spark. 
-![alt text](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/SparkImporterApplicationFlow.png "bpmn.ai-core Pipeline")
+![alt text](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/BpmnaiApplicationFlow.png "bpmn.ai-core Pipeline")
 
 
 ## CSV Import and Processing
@@ -71,7 +71,7 @@ This application (application class: KafkaProcessingApplication) retrieves data 
 
 Parameter                 | Description                | mandatory
 --------------------------|----------------------------|----------------------
--fs or --file-source      | Path of the folder containing the data from a SparkImporterKafkaImportApplication run. | yes
+-fs or --file-source      | Path of the folder containing the data from a KafkaImportApplication run. | yes
 -fd or --file-destination | The name of the target folder, where the resulting CSV file is being stored (the data mining table). | yes
 -dl or --data-level       | Which level should the resulting data have. It can be "process" or "activity". | no (default is process)
 -d or --delimiter         | Character or string that should be used in the resulting CSV file as a separator for fields such as [ ;, &#124; or &#124;&#124;&#124; ]. Please make sure that these are not contained in your data. | yes

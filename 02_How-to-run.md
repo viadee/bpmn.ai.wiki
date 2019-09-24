@@ -27,10 +27,10 @@ In order to run the application with spark-submit you first need to package the 
 Then you can run the spark-submit command from the bin folder of your Apache Spark installation by referencing the created JAR file and the Spark application class you would like to run including its parameters.
 
 	bin/spark-submit \
-		--class de.viadee.bpmnai.core.SparkImporterCSVApplication \
+		--class de.viadee.bpmnai.core.CSVImportAndProcessingApplication \
 		--master "local[*]" \
 		--deploy-mode client \
-		--name ViadeeSparkImporter \
+		--name ViadeeBpmnai \
 		<path_to_packaged_jar_with_dependencies> \
 		-fs <path_to_input_csv> \
 		-fd <path_to_target_folder_for_results> \
@@ -41,7 +41,7 @@ All application parameters available in each bpmn.ai application can be found in
 Make sure to run the applciation twice if no configuration file was existing during first run, as then it will only create the configuration file, but not do the complete processing.
 
 ## Setup and run in IntelliJ / Eclipse
-In order for the SparkImporterApplications to run in IntelliJ the run configuration needs to be amended.
+In order for the bpmn.ai-core applications to run in IntelliJ the run configuration needs to be amended.
 Try to run the Applicaiton once as a Java Application and the add the following parameters in the run configuration:
 
 ### VM arguments

@@ -47,7 +47,7 @@ The graphic below shows the different tutorials and how they are related to the 
 
 The following graphic shows the pipeline through which the data flows from Camunda to the Machine Learning engine. Each of the three applications serves a specific purpose and specific use cases concerning importing, aggregating and transforming data and exporting it from Apache Spark.
 
-![alt text](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/SparkImporterApplicationFlow.png "bpmn.ai-core Pipeline")
+![alt text](https://github.com/viadee/bpmn.ai/blob/master/bpmnai-core/doc/BpmnaiApplicationFlow.png "bpmn.ai-core Pipeline")
 
 ### CSVImportAndProcessingApplication
 

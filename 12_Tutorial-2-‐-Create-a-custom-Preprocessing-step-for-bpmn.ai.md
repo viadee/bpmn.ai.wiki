@@ -33,7 +33,7 @@ First a new java class has to be created and the step has to be implemented (e.g
 
 ```java
 import de.viadee.bpmnai.core.processing.interfaces.PreprocessingStepInterface;
-import de.viadee.bpmnai.core.util.logging.SparkImporterLogger;
+import de.viadee.bpmnai.core.util.logging.BpmnaiLogger;
 import org.apache.spark.sql.Dataset;
 import org.apache.spark.sql.Row;
 import org.apache.spark.sql.functions;
@@ -43,7 +43,7 @@ public class CheckApprovedStep implements PreprocessingStepInterface {
 
     public Dataset<Row> runPreprocessingStep(Dataset<Row> dataset, boolean writeStepResultIntoFile, String dataLevel,Map<String, Object> parameters) {
         if (parameters == null) {
-            SparkImporterLogger.getInstance().writeWarn("No parameters found");
+            BpmnaiLogger.getInstance().writeWarn("No parameters found");
             return dataset;
         }
         String colName = (String) parameters.get("column");
