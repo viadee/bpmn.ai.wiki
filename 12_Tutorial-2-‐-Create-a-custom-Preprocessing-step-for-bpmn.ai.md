@@ -32,8 +32,8 @@ An important part of *bpmn.ai* is to use the preprocessed data for the data mini
 First a new java class has to be created and the step has to be implemented (e.g. class name: CheckApprovedStep). The respective column name (in this case *approved*) has to be passed as a parameter via the configuration file.
 
 ```java
-import de.viadee.ki.sparkimporter.processing.interfaces.PreprocessingStepInterface;
-import de.viadee.ki.sparkimporter.util.SparkImporterLogger;
+import de.viadee.bpmnai.core.processing.interfaces.PreprocessingStepInterface;
+import de.viadee.bpmnai.core.util.logging.SparkImporterLogger;
 import org.apache.spark.sql.Dataset;
 import org.apache.spark.sql.Row;
 import org.apache.spark.sql.functions;
@@ -95,7 +95,7 @@ The configuration file is now in the folder of your project. The new step can no
 ```json
 {      
 	"id": "CheckApprovedStep",
-	"className":"de.viadee.ki.TestApp.CheckApprovedStep",
+	"className":"de.viadee.bpmnai.TestApp.CheckApprovedStep",
 	"dependsOn": "TypeCastStep",
 	"parameters":{
 		"column":  "approved"

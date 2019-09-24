@@ -84,7 +84,7 @@ The filter query can be passed exemplary to the step as a parameter as follows:
 ```
 {
 "id": "DataFilterStep",
-"className": "de.viadee.ki.sparkimporter.processing.steps.userconfig.DataFilterStep",
+"className": "de.viadee.bpmnai.core.processing.steps.userconfig.DataFilterStep",
 "dependsOn": "",
 "comment": "",
 	"parameters":{

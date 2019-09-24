@@ -301,7 +301,7 @@ Property      |  Description
 --------------|-------------
 steps | an array of step configuration that make up the pipeline.
 id  | A unique id for the step. It is used for the dependsOn parameter in other steps.
-className       | The full qualified name of the implementing class e.g. "de.viadee.ki.sparkimporter.DataFilterStep". The class need to implement the PreprocessingStepInterface.
+className       | The full qualified name of the implementing class e.g. "de.viadee.bpmnai.core.DataFilterStep". The class need to implement the PreprocessingStepInterface.
 dependsOn  | The id of the step that this step depends on. It will be run after the step it depends on. If more that one step depends on a step order of those dependent steps is random. 
 parameters  | The parameters attribute can hold mutiple key value pairs of parameters relvant for the step. This attribute is generically converted to a Map<String, Object> and given to the step by the parameters attribute in the runPreprocessingStep method of the PreprocessingStepInterface.
 
@@ -313,7 +313,7 @@ Example:
 	    "steps": [
 	    	{
 	    		"id": "NewStep1",
-	    		"className": "de.viadee.ki.steps.NewStep1",
+	    		"className": "de.viadee.bpmnai.steps.NewStep1",
 	    		"dependsOn": "TypeCastStep",
 	    		"parameters": {
 	    			"parameter1": 23,

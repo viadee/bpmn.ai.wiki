@@ -10,7 +10,7 @@ The Docker container will automatically use all CPUs available to Docker.
 	docker run -it --rm \
 		-v <local_folder_to_map_into_docker_container>:/data \
 		viadee/bpmn.ai:latest \
-		de.viadee.ki.sparkimporter.SparkImporterCSVApplication \
+		de.viadee.bpmnai.core.SparkImporterCSVApplication \
 		-fs /data/<path_to_input_csv_using_path_inside_docker_container> \
 		-fd /data/<path_to_target_folder_for_results_using_path_inside_docker_container> \
 		-d <field_delimiter>
@@ -27,7 +27,7 @@ In order to run the application with spark-submit you first need to package the 
 Then you can run the spark-submit command from the bin folder of your Apache Spark installation by referencing the created JAR file and the Spark application class you would like to run including its parameters.
 
 	bin/spark-submit \
-		--class de.viadee.ki.sparkimporter.SparkImporterCSVApplication \
+		--class de.viadee.bpmnai.core.SparkImporterCSVApplication \
 		--master "local[*]" \
 		--deploy-mode client \
 		--name ViadeeSparkImporter \
