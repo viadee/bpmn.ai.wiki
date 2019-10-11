@@ -10,7 +10,7 @@ The following installations have to be done in advance:
 Afterwards, clone the repository and import the files into your preferred IDE (note Maven dependencies). Select the *bpmnai-core* folder instead of *bpmn.ai* as the root of the project. 
 
 ## 2. Export Camunda data
-If you do not have a Camunda database available yet, you can skip this step and use the example file [camundaExport](/viadee/bpmn.ai/blob/master/tutorials/spark%20importer/camundaExport.csv) as a data basis.
+If you do not have a Camunda database available yet, you can skip this step and use the example file [camundaExport](/viadee/bpmn.ai/blob/master/tutorials/bpmnai-core/camundaExport.csv) as a data basis.
 
 To export the data from Camunda the tables *ACT_HI_PROCINST* and *ACT_HI_VARINST* have to be selected from the Camunda h2 database. For example the tool [razorsql](https://razorsql.com/) can be used for this.
 
@@ -30,7 +30,7 @@ In the following step the exported file will be preprocessed with the help of th
 **Program Arguments:**
 
 ```arg
--fs "./tutorials/spark importer/camundaExport.csv" -fd "./tutorials/spark importer" -d ";" -of "csv"
+-fs "./tutorials/bpmnai-core/camundaExport.csv" -fd "./tutorials/bpmnai-core" -d ";" -of "csv"
 ```
 If you extracted data from your own Camunda database, adjust the file path accordingly.
 
@@ -40,4 +40,4 @@ If you extracted data from your own Camunda database, adjust the file path accor
 -Dspark.master="local[*]"
 ```
 
-Your working directory should now contain a result folder containing the preprocessed data in csv and parquet format. To compare your results, the [result](/viadee/bpmn.ai/blob/master/tutorials/spark%20importer/result.csv) file can also be found in the tutorial folder. Beside this file a default configuration file is generated listing all steps that have been performed during the last run. If you want to modify certain steps or add new steps, you have to adjust this file accordingly and run the application again.
+Your working directory should now contain a result folder containing the preprocessed data in csv and parquet format. To compare your results, the [result](/viadee/bpmn.ai/blob/master/tutorials/bpmnai-core/result.csv) file can also be found in the tutorial folder. Beside this file a default configuration file is generated listing all steps that have been performed during the last run. If you want to modify certain steps or add new steps, you have to adjust this file accordingly and run the application again.

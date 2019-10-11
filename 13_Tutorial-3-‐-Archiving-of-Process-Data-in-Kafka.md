@@ -52,7 +52,7 @@ Run the *PollingClientApllication* to extract the process data and store them in
 
 ## 2. Using the JSON-Import
 This part of the tutorial serves to store process data in Apache Kafka **without having a Camunda database available**.
-Since you cloned the bpmnai-core repository already, you can now build the [kafkatutorialproducer](https://github.com/viadee/bpmn.ai/tree/master/tutorials/spark%20importer/kafkatutorialproducer) submodule.
+Since you cloned the bpmnai-core repository already, you can now build the [kafkatutorialproducer](https://github.com/viadee/bpmn.ai/tree/master/tutorials/bpmnai-core/kafkatutorialproducer) submodule.
 Two JSON based data sources are provided to be imported to Kafka: The *processInstances.json* contains 7 entries to be processed, the *variableUpdate.json* consists of 36 variable updates to be processed.
 
 By running the *KafkaProducerApp*, kafka will be filled with data on server defined in the app: "127.0.0.1:19092".
